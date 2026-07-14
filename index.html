@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Italiano Pro 🇮🇹</title>
+
+<style>
+
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f8fafc;
+color:#1e293b;
+transition:.3s;
+}
+
+.dark{
+background:#0f172a;
+color:white;
+}
+
+header{
+position:sticky;
+top:0;
+background:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 5px 20px #ddd;
+z-index:10;
+}
+
+.dark header{
+background:#1e293b;
+}
+
+.logo{
+font-size:25px;
+font-weight:bold;
+color:#009246;
+}
+
+nav a{
+margin:10px;
+text-decoration:none;
+color:#334155;
+}
+
+.dark nav a{
+color:white;
+}
+
+button{
+background:#009246;
+border:none;
+color:white;
+padding:12px 25px;
+border-radius:30px;
+cursor:pointer;
+}
+
+
+.hero{
+
+padding:90px 8%;
+text-align:center;
+
+}
+
+
+.hero h1{
+
+font-size:60px;
+
+}
+
+
+.hero span{
+
+color:#ce2b37;
+
+}
+
+
+.hero p{
+
+font-size:20px;
+margin:25px;
+
+}
+
+
+.container{
+
+padding:60px 8%;
+
+}
+
+
+.title{
+
+text-align:center;
+font-size:35px;
+margin-bottom:40px;
+
+}
+
+
+.grid{
+
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+
+}
+
+
+.card{
+
+background:white;
+padding:30px;
+border-radius:25px;
+box-shadow:0 10px 30px #ddd;
+
+}
+
+
+.dark .card{
+
+background:#1e293b;
+
+}
+
+
+
+.flag{
+
+font-size:80px;
+
+}
+
+
+
+.progress{
+
+height:20px;
+background:#ddd;
+border-radius:20px;
+
+}
+
+
+.progress div{
+
+height:100%;
+width:75%;
+background:#009246;
+border-radius:20px;
+
+}
+
+
+
+.words{
+
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+justify-content:center;
+
+}
+
+
+.word{
+
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 15px #ddd;
+
+}
+
+
+.dark .word{
+
+background:#1e293b;
+
+}
+
+
+
+.quiz button{
+
+margin:10px;
+
+}
+
+
+
+.price{
+
+text-align:center;
+font-size:35px;
+
+}
+
+
+footer{
+
+background:#1e293b;
+color:white;
+padding:30px;
+text-align:center;
+
+}
+
+
+@media(max-width:700px){
+
+.hero h1{
+font-size:40px;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+🇮🇹 Italiano Pro
+</div>
+
+
+<nav>
+
+<a href="#courses">Courses</a>
+<a href="#words">Vocabulary</a>
+<a href="#quiz">Quiz</a>
+<a href="#profile">Profile</a>
+
+</nav>
+
+
+<button onclick="darkMode()">
+🌙
+</button>
+
+
+</header>
+
+
+
+
+
+<section class="hero">
+
+<div class="flag">
+🇮🇹
+</div>
+
+
+<h1>
+Learn <span>Italian</span> like a native
+</h1>
+
+
+<p>
+Master Italian with lessons, vocabulary,
+quizzes and speaking practice.
+</p>
+
+
+<button>
+Start Learning
+</button>
+
+
+</section>
+
+
+
+
+
+<section id="courses" class="container">
+
+
+<h2 class="title">
+Italian Courses
+</h2>
+
+
+<div class="grid">
+
+
+<div class="card">
+<h2>A1 Beginner</h2>
+<p>
+Greetings, numbers,
+basic conversations.
+</p>
+<button>
+Start
+</button>
+</div>
+
+
+<div class="card">
+<h2>A2 Elementary</h2>
+<p>
+Travel, food,
+daily Italian.
+</p>
+<button>
+Start
+</button>
+</div>
+
+
+
+<div class="card">
+<h2>B1 Intermediate</h2>
+<p>
+Real conversations,
+grammar mastery.
+</p>
+<button>
+Start
+</button>
+</div>
+
+
+
+<div class="card">
+<h2>B2 Advanced</h2>
+<p>
+Speak confidently
+with natives.
+</p>
+<button>
+Start
+</button>
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+
+<section id="words" class="container">
+
+
+<h2 class="title">
+Vocabulary Trainer
+</h2>
+
+
+<div class="words">
+
+
+<div class="word">
+Ciao<br>
+Hello
+</div>
+
+
+<div class="word">
+Grazie<br>
+Thank you
+</div>
+
+
+<div class="word">
+Amore<br>
+Love
+</div>
+
+
+<div class="word">
+Casa<br>
+House
+</div>
+
+
+<div class="word">
+Mangiare<br>
+Eat
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section id="quiz" class="container">
+
+
+<h2 class="title">
+Italian Quiz
+</h2>
+
+
+<div class="card quiz">
+
+
+<h2>
+How do you say "Good morning"?
+</h2>
+
+
+<button onclick="correct()">
+Buongiorno
+</button>
+
+
+<button>
+Grazie
+</button>
+
+
+<button>
+Arrivederci
+</button>
+
+
+<h3 id="result"></h3>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section id="profile" class="container">
+
+
+<h2 class="title">
+Your Progress
+</h2>
+
+
+<div class="card">
+
+
+<h2>
+Level B1 🇮🇹
+</h2>
+
+
+<p>
+🔥 Daily streak: 21 days
+</p>
+
+
+<p>
+📚 Words learned: 1250
+</p>
+
+
+<p>
+🏆 XP: 4850
+</p>
+
+
+<br>
+
+
+<div class="progress">
+
+<div></div>
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="container">
+
+
+<h2 class="title">
+Speaking Practice 🎤
+</h2>
+
+
+<div class="card">
+
+
+<h2>
+"Come stai?"
+</h2>
+
+
+<p>
+Record yourself saying the sentence.
+</p>
+
+
+<button onclick="alert('Recording feature coming soon!')">
+🎤 Record
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<section class="container">
+
+
+<h2 class="title">
+Choose Plan
+</h2>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+<h2>
+Free
+</h2>
+
+<p>
+Basic lessons
+<br>
+Vocabulary
+<br>
+Quizzes
+</p>
+
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+Pro ⭐
+</h2>
+
+<h3 class="price">
+€9.99/month
+</h3>
+
+<p>
+AI Tutor
+<br>
+Speaking practice
+<br>
+Unlimited lessons
+</p>
+
+
+<button>
+Upgrade
+</button>
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<footer>
+
+© 2026 Italiano Pro 🇮🇹
+<br>
+Learn Italian beautifully.
+
+</footer>
+
+
+
+
+
+<script>
+
+
+function darkMode(){
+
+document.body.classList.toggle("dark");
+
+}
+
+
+
+function correct(){
+
+document.getElementById("result").innerHTML=
+"✅ Correct! +10 XP";
+
+}
+
+
+</script>
+
+
+
+</body>
+
+</html>
